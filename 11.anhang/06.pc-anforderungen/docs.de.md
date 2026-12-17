@@ -8,9 +8,9 @@ visible: true
 
 #### Computeranforderungen
 
-LUPO ist eine Microsoft Access Datenbank und läuft auf jedem PC mit Windows 10 oder höher.
+LUPO ist eine Microsoft-Access-Datenbank und läuft auf jedem PC mit Windows 10 oder höher.
 
-Ihr Computer sollte die folgenden minimalen Leistungsmerkmale aufweisen:
+Für eine Neuanschaffung empfehlen wir einen Computer mit den folgenden minimalen Leistungsmerkmalen:
 
 - Windows 11
 - Core i3 10th Gen 
@@ -21,26 +21,30 @@ Ihr Computer sollte die folgenden minimalen Leistungsmerkmale aufweisen:
 
 ### Microsoft 365 Access Runtime
 
-Microsoft 365 Access Runtime ist eine kostenlose Software, die es ermöglicht, Microsoft Access-Datenbanken auf einem Computer ohne Microsoft Office zu öffnen und zu bearbeiten. Sie ist für die Nutzung von LUPO erforderlich, da LUPO eine Microsoft Access-Datenbank ist. Es muss die 32-Bit-Version von Microsoft 365 Access Runtime installiert sein.
+Microsoft 365 Access Runtime ist eine kostenlose Software, die es ermöglicht, Microsoft Access-Datenbanken auf einem Computer ohne Microsoft Office zu öffnen und zu bearbeiten. Sie ist für die Nutzung von LUPO erforderlich, wenn kein Microsoft Access installiert ist. Das LUPO-Setup lädt die Access Runtime bei Bedarf herunter und installiert sie.
+
+LUPO läuft mit der 32-Bit- und mit der 64-Bit-Version von Access. Die Bit-Version von Access muss zu einer bereits installierten Office-Version passen. Für 64-Bit gibt es ein eigenes Setup (siehe [Setup](/installation/setup)).
 
 #### Bondrucker
 
-Der Bondrucker wird mit einer speziellen Software (POS, OPOS) angesteuert und muss nicht als Windows-Drucker installiert werden. Bitte beachten Sie die separate [Anleitung zur Installation eines Bondruckers](../epson-bondrucker).
+Der Bondrucker wird mit einer speziellen Software (POS, OPOS) angesteuert und muss nicht als Windows-Drucker installiert werden. Bitte beachten Sie die separate [Anleitung zur Installation eines Bondruckers](/installation/epson-bondrucker).
 
 Unterstützte Modelle:
 
 **EPSON:**  
-TM-U220D / TM-T88III / TM-T88IV / TM-T20 / TM-T20II / TM-T20III
+TM-U220D / TM-T88III / TM-T88IV / TM-T88V / TM-T20 / TM-T20II / TM-T20III / TM-T20IV
 
 **Bixolon:**  
 SRP-350 / SRP-350plus
 
 **Metapace:**  
-T-2
+T-2 / T-3
 
-Bei einer Neuanschaffung empfehlen wir den EPSON TM-T20III
+Bei einer Neuanschaffung empfehlen wir den EPSON TM-T20IV.
 
-Die Bondrucker EPSON TM-U220D / TM-T88III werden über die serielle Schnittstelle gesteuert und an einem seriellen 9-Pol Stecker (COM, RS232) am Computer angeschlossen. Verfügt Ihr PC über keinen solchen Anschluss (was bei neueren PCs meist der Fall ist) kann dieser mit einer PCI oder PCI-Express Karte nachgerüstet werden. Eine solche Karte kostet um die Fr. 40.-
+Mit 64-Bit-Access werden die EPSON-Drucker über das Hilfsprogramm OposPrintBridge.exe angesteuert, welches mit LUPO installiert wird.
+
+Die Bondrucker EPSON TM-U220D / TM-T88III werden über die serielle Schnittstelle gesteuert und an einem seriellen 9-Pol Stecker (COM, RS232) am Computer angeschlossen. Verfügt Ihr PC über keinen solchen Anschluss (was bei neueren PCs meist der Fall ist), kann dieser mit einer PCI-Express-Karte oder einem USB-Seriell-Adapter nachgerüstet werden.
 
 Die TM-U Drucker verwenden normales Rollen-Papier von 76 mm Breite und drucken mit einem Farbband vom Typ ERC-38 in violett, schwarz oder rot-schwarz.
 
@@ -50,9 +54,9 @@ Die TM-T88 und TM-T20 Drucker von EPSON und die Drucker von Bixolon und Metapace
 
 Der Barcodescanner wird an einer USB-Buchse angeschlossen und erfordert keine weitere Hardware oder freie Steckplätze.
 
-Ältere Barcodescanner (z.B. vom Hersteller Intermec) haben ein Kabel mit Weiche (Keyboard-wedge) und werden an den PS/2 Tastaturanschluss angeschlossen. Hat der PC keinen solchen Anschluss kann der Scanner eventuell nicht verwendet werden, da PS/2 zu USB Adapter nicht auf allen Systemen zuverlässig funktionieren.
+Ältere Barcodescanner (z.B. vom Hersteller Intermec) haben ein Kabel mit Weiche (Keyboard-wedge) und werden an den PS/2 Tastaturanschluss angeschlossen. Hat der PC keinen solchen Anschluss, kann der Scanner eventuell nicht verwendet werden, da PS/2 zu USB Adapter nicht auf allen Systemen zuverlässig funktionieren.
 
-LUPO verwendet Barcodes mit CODE 39 und der Scanner muss so konfiguriert sein, dass weder die * (Asterisk) noch der Zeilenumbruch am Ende der gelesenen Zeichensequenz übermittelt werden.
+LUPO verwendet Barcodes mit CODE 39, und der Scanner muss so konfiguriert sein, dass weder die * (Asterisk) noch der Zeilenumbruch am Ende der gelesenen Zeichensequenz übermittelt werden.
 
 #### Internet
 
@@ -65,7 +69,7 @@ Für den Zugriff auf die Online-Spieledatenbank und den Betrieb des WebSync-Prog
 * Nach Programmupdates prüfen und diese herunterladen
 * Fernwartung mit TeamViewer
 * Versenden der Erinnerungen und Mahnungen per E-Mail
-* Versenden eines E-Mails, wenn reserviertes Spiel eingetroffen ist
+* Versenden eines E-Mails, wenn ein reserviertes Spiel eingetroffen ist
 * Zugriff auf Online-Spieldatenbank mit Foto, Spielbeschreibung etc.
 * WebSync-Programm zur Synchronisation von Ausleihstatus und Online-Verlängerungen (LUPO <-> Website) 
 
@@ -73,38 +77,29 @@ Alle Funktionen laufen bereits mit minimaler Geschwindigkeit von 10 Megabit pro 
 
 #### Netzwerk
 
-Falls Sie LUPO im Netzwerk betreiben wollen müssen die beiden Computer miteinander verbunden sein. Ein 'normales' Windows Netzwerk genügt. Es ist empfehlenswert die PC's mit einem Netzwerk-Switch (kleines Gerät, ab Fr. 40.-) zu verkabeln. Wireless-Netzwerke sind nicht zu empfehlen!
+Falls Sie LUPO im Netzwerk betreiben wollen, müssen die beiden Computer miteinander verbunden sein. Ein «normales» Windows-Netzwerk genügt. Es ist empfehlenswert, die PCs mit einem Netzwerk-Switch (kleines Gerät, ab Fr. 40.–) zu verkabeln. Wireless-Netzwerke sind nicht zu empfehlen!
 
 #### Drucker
 
-Sie sollten über einen Tintenstrahl- oder Laserdrucker verfügen. Die [Abokarten zum raustrennen](https://www.ludothekprogramm.ch/shop/item/abokarten) können nur mit einem Laserdrucker bedruckt werden.
+Sie sollten über einen Tintenstrahl- oder Laserdrucker verfügen. Die [Abokarten zum Raustrennen](https://www.ludothekprogramm.ch/shop/item/abokarten) können nur mit einem Laserdrucker bedruckt werden.
 
-Für Barcodeetiketten kann ein [DYMO LabelWriter](https://www.ludothekprogramm.ch/shop/category/etikettendrucker) eingesetzt werden, für die Kundenquittung ein [EPSON Bondrucker](https://www.ludothekprogramm.ch/shop/category/bondrucker-2).
+Für Barcodeetiketten kann ein Etikettendrucker ([DYMO LabelWriter](https://www.ludothekprogramm.ch/shop/category/etikettendrucker) oder [Brother P-touch](/installation/brother-etikettendrucker)) eingesetzt werden, für die Kundenquittung ein [EPSON Bondrucker](https://www.ludothekprogramm.ch/shop/category/bondrucker-2).
 
 
 #### Windows 10 / 11
 
 LUPO kann auf jeder Windows-Version ab Windows 10 problemlos installiert werden. Je nach Benutzerkonten-Einstellung und -Rechten muss das Programm mit Administrator-Rechten installiert werden.
 
-#### Windows 8 / 8.1
+#### Windows XP / Vista / 7 / 8 / 8.1
 
-Diese OS-Versionen sind zwar schon ziemlich veraltet, aber unsere Tests zeigten, dass die Software trotzdem stabil läuft. 
+Dies sind zu alte Windows-Versionen, welche von Microsoft nicht mehr unterstützt werden. Sie benötigen einen neueren PC!
 
-#### Windows XP / Vista / 7
+#### Microsoft Office 32 Bit oder 64 Bit
 
-Dies sind definitiv zu alte Windows-Versionen. Sie benötigen einen neueren PC!
+LUPO läuft mit 32-Bit- und mit 64-Bit-Office. Ist bereits ein Office installiert, so muss das passende LUPO-Setup verwendet werden: das 32-Bit-Setup für 32-Bit-Office, das 64-Bit-Setup für 64-Bit-Office. Das 32-Bit-Setup bricht ab, wenn ein 64-Bit-Office installiert ist. Wie die Bit-Version geprüft wird, steht unter [Setup](/installation/setup).
 
-#### Microsoft-Access 2010 Runtime (32 Bit)
+Die Access-2010-Runtime wird nicht mehr mitgeliefert. Das Setup installiert die aktuelle Microsoft 365 Access Runtime.
 
-Mit dem Softwarepaket LUPO wird eine Access-Runtime Version mitgeliefert. Sie benötigen also keine installierte Access-Vollversion damit LUPO auf Ihrem Computer läuft.
-Die Access-Runtime ist eine abgespeckte Version von Microsoft Access, die es ermöglicht, Access-Datenbanken auszuführen, ohne dass die vollständige Access-Anwendung installiert sein muss.
-Die Access-Runtime 2010 ist im Setup enthalten. Sie können aber auch die aktuelle Access Runtime von Microsoft herunterladen und installieren. Diese muss jedoch zwingend in der 32-Bit Version installiert werden, da LUPO eine 32-Bit Anwendung ist.
+#### Microsoft Office 2016 / 2019 / 2021 / 2024 / 365
 
-#### Microsoft Office 64 Bit
-
-Es darf kein 64-Bit Office installiert sein, LUPO läuft NUR in einer 32-Bit Office-Umgebung. Die Microsoft-Access 2010 Runtime (32 Bit) kann parallel zu einem neuern 64-Bit Office installiert werden. 
-Das Problem an 64-Bit ist, dass das für den Bondrucker notwendige ocx von EPSON nicht in einer 64-Bit Version angeboten wird.
-
-#### Microsoft Office 2013 / 2016 / 2019 / 2021 / 2024
-
-Auch wenn eine neuere Office-Version als 2010 installiert ist, funktioniert LUPO einwandfrei. Falls ein Access installiert ist, kann das LUPO auch mit der neueren Access-Version geöffnet werden. Wichtig ist dabei, dass es eine 32-Bit Installation ist. 
+Falls ein Access installiert ist, kann LUPO auch mit dieser Access-Version geöffnet werden. Die Access Runtime wird dann nicht benötigt.

@@ -8,7 +8,7 @@ visible: true
 
 ## Stammdaten Beispiele
 
-Bevor Sie mit dem Erfassen der Spieldaten beginnen, sollten Sie wissen, welche Spieleigenschaften Sie vergeben wollen. Hier sehen Sie wie die Tabellen der Spielgebühren und -arten aussehen könnte.
+Bevor Sie mit dem Erfassen der Spieldaten beginnen, sollten Sie wissen, welche Spieleigenschaften Sie vergeben wollen. Hier sehen Sie, wie die Tabellen der Spielgebühren und -arten aussehen könnten.
 
 ### Spielgebühren
 
@@ -47,7 +47,7 @@ Es kann von Vorteil sein, eine Gebühr doppelt zu erfassen (im Beispiel Fr. 2.00
 
 Der einer Spielart zugeordnete Nummernkreis dient lediglich zum Berechnen der Nummer eines neuen Spiels. Es ist jedoch auch möglich, ein Spiel mit der Nummer 1234 (1000er = Aussenspiele) der Gruppe 5000 (Gesellschaftsspiele) zuzuordnen.
 
-Wenn Sie eine neue Spieleigenschaft erfassen wollen, welche zwischen zwei bestehenden liegt (z.B. 4500) dann müssen Sie diese in ein neues, leeres Feld unten in der Liste erfassen. **Fügen Sie die neue Gruppe NICHT in der Mitte der Liste ein**, indem Sie eine bestehende Gruppe überschreiben. Würde 5000 mit 4500, 6000 mit 5000 usw. überschreiben werden wären alle bisherigen 5000er Spiele neu der Kategorie 4500 zugeordnet.
+Wenn Sie eine neue Spieleigenschaft erfassen wollen, welche zwischen zwei bestehenden liegt (z.B. 4500) dann müssen Sie diese in ein neues, leeres Feld unten in der Liste erfassen. **Fügen Sie die neue Gruppe NICHT in der Mitte der Liste ein**, indem Sie eine bestehende Gruppe überschreiben. Würde 5000 mit 4500, 6000 mit 5000 usw. überschrieben, so wären alle bisherigen 5000er Spiele neu der Kategorie 4500 zugeordnet.
 
 ### Spielnummer-Vergabe
 

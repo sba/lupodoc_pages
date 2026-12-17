@@ -14,6 +14,8 @@ content:
 
 # Einstellungen
 
+Die Einstellungen werden mit **Übersicht → Einstellungen** geöffnet. Dort befindet sich auch der Eintrag **Übungsversion**; er ist im Kapitel Start unter [Übungsversion](/start/uebungsversion) beschrieben.
+
 {% for p in page.collection %}
 <a href="{{p.url}}"><h5>{{ p.title }}</h5></a>
 {% endfor %}

@@ -12,7 +12,7 @@ Wenn an den Spiele-Daten etwas geändert oder ein neues Spielfoto erfasst wird, 
 
 ![spielliste_exportfenster](../../images/spielliste_exportfenster.png)
 
-Das Exportfenster wird vom LUPO-Menüband mit dem Button **Joomla!** geöffnet.
+Das Exportfenster wird vom LUPO-Menüband mit dem Button **Webseite** (Gruppe Internet) geöffnet.
 
 ![spielliste_internetexport ](../../images/spielliste_internetexport.png)
 

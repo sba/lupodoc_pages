@@ -1,5 +1,5 @@
 ---
-title: Mitarbeiterleistungen
+title: Arbeitszeiten
 taxonomy:
     category:
         - docs
@@ -10,4 +10,4 @@ Liste aller erfassten Arbeitszeiten der Mitarbeiterinnen zwischen der eingetrage
 
 ![mitarbeiterleistungen](../../images/mitarbeiterleistungen.png)
 
-Arbeitsrapport Mitarbeiter zeigt einen Bericht mit der Summe aller Arbeitszeiten.
+<span class="btn-lupo">Arbeitsrapport Mitarbeiter</span> zeigt einen Bericht mit der Summe aller Arbeitszeiten pro Mitarbeiterin. <span class="btn-lupo">Arbeitsrapport Mitarbeiter Details</span> zeigt zusätzlich die einzelnen Einsätze an.

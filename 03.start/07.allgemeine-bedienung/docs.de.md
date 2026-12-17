@@ -26,17 +26,21 @@ Mit diesen Steuerelementen kann zwischen dem ersten, vorherigen, nächsten und l
 
 #### Rich-Text Felder
 
-Einige Textfelder – z.B. das Spielmemo oder der Spielinhalt – können formatierten Text enthalten. Sobald Text markiert wird, wird eine Symbolleiste zum Formatieren eingeblendet:
+Einige Textfelder – z.B. das Spielmemo oder der Spielinhalt – können formatierten Text enthalten. Sobald Text markiert wird, wird eine Symbolleiste zum Formatieren eingeblendet. Mit einem Rechtsklick auf das Feld kann über den Kontextmenüeintrag **Formatierung entfernen** die Formatierung wieder gelöscht werden.
 
 ![rich-text](../../images/rich-text.png)
 
+#### Grosses Textfenster
+
+Bei einigen Textfeldern (z. B. Kundenmemo, Spielmemo oder Spielbeschreibung) öffnet ein Doppelklick ein Fenster mit einem grossen Textfeld. So können auch längere Texte bequem gelesen und bearbeitet werden.
+
 #### Kalender
 
-Immer wenn hinter einem Datum das Kalendersymbol angezeigt wird können Sie durch Klicken den Kalender öffnen. Mit Heute wechseln Sie im Kalender zum aktuellen Datum, mit Übernehmen wählen Sie das angwählte Datum aus.
+Immer wenn hinter einem Datum das Kalendersymbol angezeigt wird, können Sie durch Klicken den Kalender öffnen. Mit Heute wechseln Sie im Kalender zum aktuellen Datum, mit Übernehmen wählen Sie das angewählte Datum aus.
 
 ![kalender](../../images/kalender.png)
 
-Ferientage werden im Kalender rot dargestellt
+Ferientage werden im Kalender rot dargestellt.
 
 #### Barcodes
 
@@ -50,17 +54,17 @@ Spiel-Strichcodes: **Ausleihfenster, Spiele, Spiele Suchen**
 
 ![auswahlfeld](../../images/auswahlfeld.png?classes=left " ")
 
-Das Feld kann mit der Maus oder durch Drücken der <kbd>F4</kbd>-Taste aufgeklappt werden. Wenn Sie in ein leeres Auswahlfeld schreiben, wird der angezeigte Eintrag durch drücken von <kbd>Enter</kbd> ausgewählt. Es gibt zwei Arten von Auswahlfeldern: Die einen lassen jede Texteingabe zu, die andern erlauben nur Eingaben aus der vorhandenen Auswahl.
+Das Feld kann mit der Maus oder durch Drücken der <kbd>F4</kbd>-Taste aufgeklappt werden. Wenn Sie in ein leeres Auswahlfeld schreiben, wird der angezeigte Eintrag durch Drücken von <kbd>Enter</kbd> ausgewählt. Es gibt zwei Arten von Auswahlfeldern: Die einen lassen jede Texteingabe zu, die anderen erlauben nur Eingaben aus der vorhandenen Auswahl.
 
 #### Bedienung mit der Tastatur
 
-In Windows gibt es wichtige Tastaturbefehle, welche in fast jedem anderen Programm verwendet werden können und die Bedienung erleichtern. Darunter zählen unter andern:
+In Windows gibt es wichtige Tastaturbefehle, welche in fast jedem anderen Programm verwendet werden können und die Bedienung erleichtern. Dazu zählen unter anderen:
 
 <kbd>Ctrl</kbd> + <kbd>c</kbd> um die Markierung in die Zwischenablage zu kopieren.
 
 <kbd>Ctrl</kbd> + <kbd>x</kbd> um die Markierung auszuschneiden und in die Zwischenablage zu kopieren.
 
-<kbd>Ctrl</kbd> + <kbd>v</kbd>um den Inhalt der Zwischenablage einzufügen.
+<kbd>Ctrl</kbd> + <kbd>v</kbd> um den Inhalt der Zwischenablage einzufügen.
 
 <kbd>Ctrl</kbd> + <kbd>f</kbd> öffnet das Suchfenster, nützlich in einem Datenblatt.
 

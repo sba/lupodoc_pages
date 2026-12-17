@@ -8,6 +8,17 @@ visible: true
 
 Das Fenster **Bilanz** kann mit dem Übersichtsbefehl **Buchhaltung → Bilanz** geöffnet werden.
 
+### Bilanz
+
+Für jedes Jahr (bzw. jede Zeitspanne, z. B. ein Vereinsjahr vom 1.7. bis 30.6.) wird eine Bilanz mit **Titel**, **Datum von** und **Datum bis** erfasst. Zu jedem Konto kann der **Betrag Eröffnung** eingetragen werden, daraus wird der **Saldo** berechnet.
+
+| Knopf | Funktion |
+|---|---|
+| Aktuelles Jahr hinzufügen | Erfasst eine neue Bilanz vom 1.1. bis 31.12. des aktuellen Jahres |
+| Saldo neu berechnen | Berechnet die Saldi der Konten neu, z. B. nach dem Ändern eines Eröffnungsbetrags |
+| Bilanz anzeigen | Zeigt die Bilanz in der Seitenansicht an |
+| Bilanz löschen | Löscht die ausgewählte Bilanz (die Buchungen bleiben erhalten) |
+
 ![kontobestaende](../../images/bilanz.png)
 
 
@@ -15,13 +26,14 @@ Das Fenster **Bilanz** kann mit dem Übersichtsbefehl **Buchhaltung → Bilanz**
 
 Der von LUPO verwendete Kontenplan entspricht mehr oder weniger einem KMU-Kontenrahmen.
 
-!! Sie dürfen die Kontobezeichnungen anpassen (z.B. Hauptkasse in PC-Konto ändern) und neue Konten erfassen. Die bestehenden Kontonummern dürfen aber nicht verändert werden.
+!! Sie dürfen die Kontobezeichnungen anpassen (z. B. Hauptkasse in PC-Konto ändern) und neue Konten erfassen. Die bestehenden Kontonummern dürfen aber nicht verändert werden.
 
-|  **Konto** | **Konto Bezeichnung** | **Buchhaltungsklasse** |  **Konntengruppe** | 
+|  **Konto** | **Konto Bezeichnung** | **Buchhaltungsklasse** |  **Kontengruppe** | 
 | --- | --- |--- |--- |
 | 1000 | Tageskasse | 100 flüssige Mittel | Aktiven | 
 | 1001 | Hauptkasse | 100 flüssige Mittel | Aktiven | 
-| 1002 | Differenzkonto | 100 fküssige Mittel | Aktiven | 
+| 1002 | Differenzkonto | 100 flüssige Mittel | Aktiven | 
+| 1003 | TWINT | 100 flüssige Mittel | Aktiven | 
 | 1009 | Bankkonto | 100 flüssige Mittel | Aktiven | 
 | 1100 | Debitoren | 110 Forderungen | Aktiven | 
 | 1109 | Verrechnungssteuern | 110 Forderungen | Aktiven | 
@@ -40,7 +52,7 @@ Der von LUPO verwendete Kontenplan entspricht mehr oder weniger einem KMU-Konten
 | 3003 | Mahngebühren | 300 Ausleihen | Ertrag | 
 | 3004 | Verlust Ausleihgebührenrabatte | 300 Ausleihen | Ertrag | 
 | 3007 | e-Abonnemente | 300 Ausleihen | Ertrag | 
-| 3009 | Abonnemente / e-Abonnemente (kombi.) | 300 Ausleihen | Ertrag | 
+| 3008 | Abonnemente / e-Abonnemente (kombi.) | 300 Ausleihen | Ertrag | 
 | 3009 | Verrechnung für Reparaturen / Verluste | 300 Ausleihen | Ertrag | 
 | 3100 | Markteinnahmen / Verkäufe | 310 Übrige Einnahmen | Ertrag | 
 | 3200 | Spenden | 320 Mitgliederbeiträge | Ertrag | 
@@ -70,11 +82,11 @@ Zeigt den Kontenplan in Seitenansicht an.
 
 #### Kontenplan bearbeiten
 
-Öffnet die Tabelle um Konten und Kontenbezeichnungen zu bearbeiten.
+Öffnet die Tabelle, um Konten und Kontenbezeichnungen zu bearbeiten.
 
 #### Buchungen anzeigen
 
-Öffnet das Fenster für Kontoauswertungen. Dort können alle gespeicherten Buchungen nach Zeitspanne oder Kontonummer gefiltert werden. 
+Öffnet das Fenster [Buchungen](/buchhaltung/buchungen). Dort können alle gespeicherten Buchungen nach Zeitspanne oder Kontonummer gefiltert werden. 
 
 #### Tagesabschluss
 
@@ -87,4 +99,4 @@ Tagesjournale über eine Zeitspanne zusammenfassen oder Buchungen für Banana ex
 
 ### Summe Kundenkonten
 
-Hier ist auf einen Blick ersichtlich welche Summe die Kunden der Ludothek noch schulden (z.B. offene Mahngebühren) und wie viel Geld insgesamt noch auf den Ausleih-Kundenkonten ist. Der Knopf <span class="btn-lupo">Adressen mit Guthaben / Schulden</span> öffnet einen Bericht, in welchem entsprechenden Kunden aufgelistet sind.
+Hier ist auf einen Blick ersichtlich, welche Summe die Kunden der Ludothek noch schulden (z. B. offene Mahngebühren) und wie viel Geld insgesamt noch auf den Ausleihkonten ist. Der Knopf <span class="btn-lupo">Adressen mit Guthaben/Schulden</span> öffnet einen Bericht, in welchem die entsprechenden Kunden aufgelistet sind.

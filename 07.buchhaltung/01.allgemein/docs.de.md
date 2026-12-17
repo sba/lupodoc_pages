@@ -6,7 +6,7 @@ taxonomy:
 visible: true
 ---
 
-Die in LUPO integrierten Buchhaltungsfunktionen genügen um eine einfache Vereinsbuchhaltung zu führen. Dieser Programmteil will keiner professionellen Buchhaltung Konkurrenz machen. Mit den gebotenen Möglichkeiten können Sie eine korrekte Buchhaltung erstellen. Genügt dies nicht, können die LUPO Daten von einem professionellen Buchhaltungsprogramm übernommen werden.
+Die in LUPO integrierten Buchhaltungsfunktionen genügen, um eine einfache Vereinsbuchhaltung zu führen. Dieser Programmteil will keiner professionellen Buchhaltung Konkurrenz machen. Mit den gebotenen Möglichkeiten können Sie eine korrekte Buchhaltung erstellen. Genügt dies nicht, können die LUPO Daten von einem professionellen Buchhaltungsprogramm übernommen werden.
 
 Es wird immer davon ausgegangen, dass der Kunde etwas zahlen muss. Wenn dies nicht der Fall ist, muss der Betrag negativ eingegeben werden.
 
@@ -16,13 +16,13 @@ Es wird immer davon ausgegangen, dass der Kunde etwas zahlen muss. Wenn dies nic
 
 Wie Ausleihgebühren, Mahnungen, Reservationskosten, Verlängerungen.
 
-##### Manuelle Buchungen vom Spiele Ausleihen und Zurücknehmen Fenster.
+##### Manuelle Buchungen im Fenster Spiele ausleihen und zurücknehmen
 
-Wie Verkauf von Spiel an Kunde, Kosten für Reparaturen verursacht durch Kunde, ... Diese Buchungen beziehen sich auf den angezeigten Kunden.
+Wie Verkauf von Spiel an Kunde, Kosten für Reparaturen verursacht durch Kunde, ... (Fenster **Einnahmen und Rückerstattungen**). Diese Buchungen beziehen sich auf den angezeigten Kunden.
 
 ##### Manuelle Buchungen aus dem Fenster **Übersicht → Buchhaltung → Manuell buchen**
 
-Ähnlich wie die manuellen Buchungen vom Spiele ausleihen und zurücknehmen Fenster, ausser dass aus anderen vordefinierten Buchungssätzen ausgewählt werden kann und sich die sich die Buchung immer auf die Ludothek-Adresse bezieht. (Jede Buchung muss mit einer Adresse verbunden sein.)
+Ähnlich wie die manuellen Buchungen im Ausleihfenster, ausser dass aus anderen vordefinierten Buchungssätzen ausgewählt werden kann. Vorgeschlagen wird die Ludothek-Adresse, es kann aber auch eine andere Adresse gewählt werden (jede Buchung muss mit einer Adresse verbunden sein). Der Kontostand des Kunden wird dabei nicht verändert.
 
 #### Kunden- und Ausleihkonto
 
@@ -30,11 +30,11 @@ Jeder Kunde hat ein Kundenkonto und ein (optionales) Ausleihkonto. Ein negativer
 
 ##### Kundenkonto
 
-Der Betrag auf dem Kundenkonto ist meistens negativ oder Null und selten positiv. Alle Buchungen werden auf dieses Konto verrechnet. Ausgenommen davon sind die Ausleih- und Verlängerungs-gebühren bei einem positiven Ausleihkontostand. Schulden des Kunden (negativer Kontostand) sind auf dem Debitorenkonto (1100) aufgeführt. Bezahlt der Kunde wird der Betrag vom Debitorenkonto auf das Tageskassenkonto gebucht.
+Der Betrag auf dem Kundenkonto ist meistens negativ oder Null und selten positiv. Alle Buchungen werden auf dieses Konto verrechnet. Ausgenommen davon sind die Ausleih- und Verlängerungsgebühren bei einem positiven Ausleihkontostand. Schulden des Kunden (negativer Kontostand) sind auf dem Debitorenkonto (1100) aufgeführt. Bezahlt der Kunde, wird der Betrag vom Debitorenkonto auf das Tageskassenkonto gebucht.
 
 ##### Ausleihkonto
 
-Das Ausleihkonto kann nur einen positiven Stand haben. Es kann 'aufgeladen' werden indem Sie eine Gutschriftenkarte einlösen. Solange Geld auf dem Ausleihkonto vorhanden ist, werden die Gebühren bei Ausleihen und Verlängerungen diesem Konto abgezogen.
+Das Ausleihkonto kann nur einen positiven Stand haben. Es kann «aufgeladen» werden, indem ein Gutschein bzw. eine Gutschriftenkarte eingelöst oder ein Guthaben umgebucht wird (Konto 2031 Vorauszahlung Ausleihkonto). Solange Geld auf dem Ausleihkonto vorhanden ist, werden die Gebühren bei Ausleihen und Verlängerungen diesem Konto abgezogen.
 
 #### Soll und Haben
 

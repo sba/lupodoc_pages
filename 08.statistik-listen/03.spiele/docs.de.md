@@ -12,7 +12,7 @@ Zeigt alle Spielkinder an. Jedes Spielkind enthält auch die Daten seiner Spielf
 
 ### Spielekatalog und Inventar drucken
 
-Spielekatalog und Inventar drucken öffnet folgendes Fenster. Diese kann auch direkt aus dem Spiele-Fenster geöffnet werden.
+<span class="btn-lupo">Spiele-Katalog und Inventar drucken...</span> öffnet folgendes Fenster. Dieses kann auch direkt aus dem Fenster Spiele geöffnet werden. Mit dem Häkchen **Liquidierte Spiele anzeigen** werden in der Liste auch die liquidierten Spiele angezeigt.
 
 ![spielliste-inventar-drucken](../../images/spielliste-inventar-drucken.png)
 
@@ -30,17 +30,17 @@ Zeigt zwei Listen an: Eine mit allen ausgeliehenen Spielen und eine mit allen Sp
 
 #### Erweitertes Inventar
 
-Diese Liste kann verwendet werden um Spiele auszumustern. Zu jedem Spiel werden die Anzahl Ausleihen pro Jahr angezeigt. Nie ausgeliehene Spiele werden fett dargestellt, liquidierte durchgestrichen.
+Diese Liste kann verwendet werden, um Spiele auszumustern. Zu jedem Spiel werden die Anzahl Ausleihen pro Jahr angezeigt. Nie ausgeliehene Spiele werden fett dargestellt, liquidierte durchgestrichen.
 
 #### Spielfilter und Sortierung
 
-Um nicht alle Spiele anzuzeigen können Filter gesetzt werden. Bei den Feldern Altersgruppe und Spielart können die vorgegebenen Werte gewählt werden. Wollen sie nur bestimmte Spielnummern anzeigen, geben Sie einen Nummernbereich ein. Wollen Sie die Spiele nach Namen filtern, so geben sie den vollen oder den Anfang des Spiel-Namens ein. Es werden dann alle Spiele, welche wie der eingetragene Name beginnen angezeigt.
+Um nicht alle Spiele anzuzeigen, können Filter gesetzt werden. Bei den Feldern Altersgruppe und Spielart können die vorgegebenen Werte gewählt werden. Wollen Sie nur bestimmte Spielnummern anzeigen, geben Sie einen Nummernbereich ein. Wollen Sie die Spiele nach Namen filtern, so geben Sie den vollen Namen oder den Anfang des Spielnamens ein. Es werden dann alle Spiele angezeigt, welche wie der eingetragene Name beginnen.
 
 
-!!!! Wenn Sie eine anders sortierte oder gefilterte Spielliste wollen, so können Sie diese selbst erstellen. Öffnen Sie dazu das Datenblatt Spiele im Statistikfenster um dann die Liste entsprechend zu filtern. Kopieren Sie die Spieldaten aus dem Datenblatt in die Zwischenablage und fügen diese in Word, Excel oder sonst wo wieder ein um die Daten anschliessend zu formatieren oder weiterzuverarbeiten.
+!!!! Wenn Sie eine anders sortierte oder gefilterte Spielliste wollen, so können Sie diese selbst erstellen. Öffnen Sie dazu das Datenblatt Spiele im Statistikfenster um dann die Liste entsprechend zu filtern. Kopieren Sie die Spieldaten aus dem Datenblatt in die Zwischenablage und fügen Sie diese in Word, Excel oder anderswo wieder ein, um die Daten anschliessend zu formatieren oder weiterzuverarbeiten. Einfacher geht es mit dem Knopf **Excel Export**.
 
 ### Spielausleihen für Statistik nachbuchen
 
-Hier können Ausleihen, welche vor der LUPO-Zeit getätigt wurden nachgebucht werden, so dass die Anzahl Ausleihen und Gebühreneinnahmen eines Spieles stimmen. Tragen Sie die Spielnummer ein, mit <kbd>Tab</kbd> zum Feld Anzahl Ausleihen springen, dann mit <kbd>Enter</kbd> Ausleihen.
+Mit <span class="btn-lupo">Spiel-Ausleihen für Statistik nachbuchen</span> können Ausleihen, welche vor der LUPO-Zeit getätigt wurden, nachgebucht werden, sodass die Anzahl Ausleihen und Gebühreneinnahmen eines Spieles stimmen. Tragen Sie die Spielnummer ein, mit <kbd>Tab</kbd> zum Feld Anzahl Ausleihen springen, dann mit <kbd>Enter</kbd> Ausleihen.
 
 ![statistik-nachbuchen](../../images/statistik-nachbuchen.png)

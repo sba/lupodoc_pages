@@ -12,46 +12,50 @@ Bringt der Kunde seine Spiele bis zum Überschreiten des Mahndatums nicht zurüc
 
 #### Mahnfristen
 
-**Erinnerung vor Fristende:** Ist das Häkchen Als E-Mail senden aktiviert so kann an Kunden mit einer E-Mailadresse eine Erinnerung gesendet werden. Es werden Spiele berücksichtigt, deren Rückgabedatum in maximal X Tagen ist und das Mahndatum noch nicht erreicht wurde.
+**Erinnerung vor Fristende:** Ist das Häkchen **Als E-Mail senden** aktiviert, so kann an Kunden mit einer E-Mailadresse eine Erinnerung gesendet werden. Es werden Spiele berücksichtigt, deren Rückgabedatum in maximal X Tagen ist und deren Mahndatum noch nicht erreicht wurde.
 
-Beispiel mit Einstellung „Erinnerung vor Fristende: 4 Tage", „Frist bis 1. Mahnung: 7 Tage": Wenn heute der 10.02.2014 ist wird für alle Spiele mit Rückgabedatum zwischen 04.02.2014 und 14.02.2014 eine Erinnerung erstellt. Spiele mit Rückgabedatum 03.02.2014 werden bereits gemahnt.
+Beispiel mit Einstellung „Erinnerung vor Fristende: 4 Tage", „Frist bis 1. Mahnung: 7 Tage": Wenn heute der 10.02.2014 ist, wird für alle Spiele mit Rückgabedatum zwischen 04.02.2014 und 14.02.2014 eine Erinnerung erstellt. Spiele mit Rückgabedatum 03.02.2014 werden bereits gemahnt.
 
-**Frist bis 1.Mahnung:** Anzahl Tage über das Rückgabedatum hinaus, bis die 1. Mahnung erstellt werden kann.
+**Frist bis 1. Mahnung:** Anzahl Tage über das Rückgabedatum hinaus, bis die 1. Mahnung erstellt werden kann.
 
-Beispiel mit Einstellung „Frist bis 1. Mahnung: 7 Tage": Ist das Rückgabedatum der 10.02.2014 werden Spiele ab dem 17.02.2014 zum Mahnen fällig.
+Beispiel mit Einstellung „Frist bis 1. Mahnung: 7 Tage": Ist das Rückgabedatum der 10.02.2014, werden Spiele ab dem 17.02.2014 zum Mahnen fällig.
 
-Die neuen Mahnfristen werden immer ab dem Datum, an welchem die Mahnung erstellt wird berechnet. Ist das Datum für die erste Mahnung der 17.02.2014, der Mahnlauf wird aber erst am 20.02.2014 gestartet, so kann eine zweite Mahnung frühestens am 27.02.2014 erstellt werden (bei Frist 7 Tage).
+Die neuen Mahnfristen werden immer ab dem Datum berechnet, an welchem die Mahnung erstellt wird. Ist das Datum für die erste Mahnung der 17.02.2014, der Mahnlauf wird aber erst am 20.02.2014 gestartet, so kann eine zweite Mahnung frühestens am 27.02.2014 erstellt werden (bei Frist 7 Tage).
 
 **Frist 1. bis 2. Mahnung (2. bis 3.):** Anzahl Tage nach dem Erstellen der ersten Mahnung, bis die zweite erstellt werden kann.
+
+**Als E-Mail senden:** Pro Mahnstufe kann festgelegt werden, ob die Mahnung an Kunden mit einer E-Mailadresse als E-Mail gesendet wird. Sonst wird ein Brief gedruckt.
 
 #### Mahngebühren (Schreibgebühr)
 
 Die Mahngebühren werden bei jeder Mahnung einzeln gerechnet. Also beträgt der totale Mahnbetrag der 2. Mahnung: 1. Mahnung [2.50] + 2. Mahnung [2.50] = [5.00].
 
+Ist **Per E-Mail kostenlos** angewählt, so wird für Mahnungen, welche per E-Mail versendet werden, keine Schreibgebühr verrechnet.
+
 #### Mahngebühren pro Spiel
 
-Für jede Mahnstufe kann definiert werden, ob neben der Schreibgebühr auch noch eine Gebühr für die säumigen Spiele verrechnet werden soll. Beim zu belastenden Betrag kann zwischen einem Fixbetrag pro Spiel oder der Spielgebühr bzw. einem Teil davon gewählt werden (bei 50% kostet die Spielgebühr eines Fr: 2.00 Spieles noch die Hälfte, also Fr. 1.00).
+Für jede Mahnstufe kann definiert werden, ob neben der Schreibgebühr auch noch eine Gebühr für die säumigen Spiele verrechnet werden soll. Beim zu belastenden Betrag kann zwischen einem Fixbetrag pro Spiel oder der Spielgebühr bzw. einem Teil davon gewählt werden (bei 50 % kostet die Spielgebühr eines Fr. 2.00-Spieles noch die Hälfte, also Fr. 1.00).
 
 #### Kundenmemo
 
-Da dem Kunden beim Mahnen die Strafgebühren direkt auf sein Konto belastet werden, und im Ausleihfenster nicht sofort ersichtlich ist, weshalb der Kunde Schulden hat, kann automatisch ein Text in das Kundenmemo geschrieben werden.
+Da dem Kunden beim Mahnen die Strafgebühren direkt auf sein Konto belastet werden und im Ausleihfenster nicht sofort ersichtlich ist, weshalb der Kunde Schulden hat, kann automatisch ein Text in das Kundenmemo geschrieben werden (**Beim Mahnen automatisch ein Kundenmemo schreiben**). Ist **Mahnmemo beim Aufrufen des Kunden anzeigen** aktiviert, beginnt das Memo mit einem Ausrufezeichen und wird beim Aufrufen des Kunden als Meldung angezeigt.
 
 #### Effektiv bezahlte Gebühr verrechnen
 
-Falls Mahngebühren pro Spiel verrechnet werden, so stellt sich die Frage, ob nun die zum Spiel definierte Gebühr verrechnet werden soll oder die effektiv vom Kunden bezahlte. Die effektiv vom Kunden bezahlte Gebühr kann von der Standard-Spielgebühr abweichen, wenn sie Spezial-Ausleihen verwenden.
+Falls Mahngebühren pro Spiel verrechnet werden, so stellt sich die Frage, ob nun die zum Spiel definierte Gebühr verrechnet werden soll oder die effektiv vom Kunden bezahlte. Die effektiv vom Kunden bezahlte Gebühr kann von der Standard-Spielgebühr abweichen, wenn Sie Spezial-Ausleihen verwenden.
 
-#### MitarbeiterInnen oder Kunden nicht Mahnen
+#### Mitarbeiterinnen oder Kunden nicht mahnen
 
-Mitarbeiterinnen oder Kunden, bei denen Keine Mahngebühr verrechnen gesetzt ist, werden nicht gemahnt. Die Adresse erscheint dennoch in der Mahnliste des Mahnen-Fensters, hat aber das Häkchen Nicht Mahnen gesetzt. Um einem solchen Kunden auf Wunsch trotzdem eine Mahnung zuzustellen, kann vor dem Verrechnen der Gebühren das Häkchen entfernt werden.
+Ist diese Option aktiviert, so werden Mitarbeiterinnen oder Kunden, bei denen **Keine Mahngebühr verrechnen** gesetzt ist, nicht gemahnt. Die Adresse erscheint dennoch in der Mahnliste des Mahnen-Fensters, hat aber das Häkchen Nicht Mahnen gesetzt. Um einem solchen Kunden auf Wunsch trotzdem eine Mahnung zuzustellen, kann vor dem Mahnlauf das Häkchen entfernt werden.
 
 #### Konto für Spiel-Mahngebühren
 
-Es kann definiert werden ob zusätzlich mit der Mahnung verrechneten Spielgebühren auf das Ausleihkonto oder das Mahnkonto verbucht werden.
+Bei **Mahn-Spielgebühren verrechnen auf Konto** kann aus dem Kontenplan gewählt werden, auf welches Konto die zusätzlich mit der Mahnung verrechneten Spielgebühren gebucht werden (z. B. Ausleihgebühren oder Mahngebühren).
 
 #### Mindest-Mahn-Spielgebühr
 
-Wird pro verspätetem Spiel eine Gebühr erhoben kann ein minimal-Betrag definiert werden. So ist es möglich, wenn z.B. bei der zweiten Mahnung 50% der Spielgebühren zu verlangt werden, für Spiele mit einer Ausleihgebühr von Fr. 1.- anstelle von 50 Rappen den Betrag von Fr. 1.- zu verrechnen.
+Wird pro verspätetem Spiel eine Gebühr erhoben, kann ein Mindestbetrag definiert werden. So ist es möglich, wenn z. B. bei der zweiten Mahnung 50 % der Spielgebühren verlangt werden, für Spiele mit einer Ausleihgebühr von Fr. 1.- anstelle von 50 Rappen den Betrag von Fr. 1.- zu verrechnen.
 
 #### Mahn-Spielgebühr für eSpiele
 
-Da bei eSpielen keine Ausleihgebühr verlangt werden darf kann ein Fixbetrag pro verspätetem eSpiel verrechnet werden.
+Da bei eSpielen keine Ausleihgebühr verlangt werden darf, kann ein Fixbetrag pro verspätetem eSpiel verrechnet werden.
